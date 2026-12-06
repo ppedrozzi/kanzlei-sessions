@@ -36,6 +36,17 @@
 
 <hr>
     
+<p id="6.12.26 18:00">
+    <time>6.12.26 18:00</time>
+    Grooves'n'Moods Nr. 2 mit Andy Brugger<br>
+    Opener mit Chris Muzik, Thomi Jordi, Andy Brugger und anderen<br>
+    Wir freuen uns auf viele Mitmusizierende und Zuhörende<br>
+    Abendverantwortung: Andy Brugger (Fragen, Ideen: andy_brugger@bluewin.ch / 079 738 05 80)<br>
+    <br>
+</p>
+
+<hr>
+    
 <p id="29.11.26 18:00">
     <time>29.11.26 18:00</time>
     Rock-Jamsession Nr. 2 mit CRIMSONNNBAND!<br>
@@ -94,7 +105,18 @@
     <a href="https://www.youtube.com/watch?v=0Lqx7ROhIe4" target="_blank">Video</a> Über 420 Klicks -> Rekord, vielen Dank!<br>
     </p>
 <br>
-<hr>
+<script>
+fetch("https://www.googleapis.com/youtube/v3/videos?part=statistics&id=0Lqx7ROhIe4&key=DEIN_API_KEY")
+    .then(response => response.json())
+    .then(data => {
+        const views = Number(data.items[0].statistics.viewCount);
+        document.getElementById("views-081126").textContent =
+            views.toLocaleString("de-CH") + " Aufrufe – Rekord, vielen Dank!";
+    })
+    .catch(error => console.log("YouTube-Zähler nicht verfügbar"));
+</script>
+
+	<hr>
     
 <p id="1.11.26 18:00">
     <time>1.11.26 18:00</time>
