@@ -107,7 +107,7 @@
 <br>
 
 <script>
-fetch("https://www.googleapis.com/youtube/v3/videos?part=statistics&id=0Lqx7ROhIe4&key=DEIN_API_KEY")
+fetch("https://www.googleapis.com/youtube/v3/videos?part=statistics&id=0Lqx7ROhIe4&key=AIzaSyDrAZA0X0ix8gNpKkErdvlbtiGOzvQ7H4U")
     .then(response => response.json())
     .then(data => {
         const views = Number(data.items[0].statistics.viewCount);
